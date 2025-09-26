@@ -1,0 +1,8 @@
+¿Qué es un ViewModel?
+
+Un ViewModel es una clase de la librería Android Jetpack que se utiliza para manejar y almacenar datos relacionados con la interfaz de usuario.
+Su principal característica es que los datos que administra sobreviven a los cambios de configuración, como por ejemplo cuando el usuario rota la pantalla o se destruye y recrea una actividad.
+
+un ViewModel se crea como una clase que hereda de la clase base ViewModel y en ella se colocan las variables y la lógica necesarias para la pantalla. Este ViewModel se asocia a una actividad o a un composable, de modo que conserva los datos aunque la interfaz se destruya y se vuelva a crear. Posteriormente, la interfaz puede acceder a esos datos y reflejar los cambios de manera automática si se utiliza en conjunto con herramientas como LiveData o StateFlow.
+
+Un ejemplo sencillo es el de un contador: sin ViewModel, al rotar la pantalla el valor vuelve a cero; con ViewModel, el dato se mantiene y el número sigue siendo el mismo. De igual manera, en una aplicación más compleja, como una lista de usuarios, el ViewModel puede encargarse de obtener y almacenar los datos, mientras la interfaz únicamente se dedica a mostrarlos.

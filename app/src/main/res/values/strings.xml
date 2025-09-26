@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clase</string>
+    <string name="login_screen_text">Iniciar sesión</string>
+    <string name="login_screen_login_button">Iniciar sesión</string>
+    <string name="login_screen_register_button">No tienes cuenta ? crea una acá</string>
+
+    <string name="register_screen_text">Crea tu cuenta</string>
+    <string name="register_screen_register_button">Crear cuenta</string>
+
+    <string name="fields_email">Correo electrónico</string>
+    <string name="fields_password">Contraseña</string>
+    <string name="fields_confirm_password">Confirmar contraseña</string>
+
+    <string name="login_screen_success">Inicio de sesion correcto</string>
+    <string name="login_screen_fail">Fallo el inicio de sesion</string>
+    <string name="login_screen_validation_email_empty">El correo es requerido</string>
+
+    <string name="users_screen_button">Ir a usuarios</string>
+    <string name="icon_exit">Salir</string>
+
+    <string name="user_form_screen_email">Email</string>
+
+    <string name="screen_login">login</string>
+    <string name="screen_register">register</string>
+    <string name="screen_log_success">logSuccess</string>
+    <string name="screen_users">users</string>
+    <string name="screen_users_form">users_form</string>
+    <string name="user_list_item">Email: %1$s Roles: %2$s</string>
+    <string name="user_form_screen_roles">Roles</string>
+    <string name="users_form_save">Guardar</string>
+
+    <string name="validation_email_required">El email es requerido</string>
+    <string name="validation_email_invalid">El email es inválido</string>
+    <string name="validation_password_required">El password es requerido</string>
+    <string name="validation_password_length">El password debe tener al menos 6 caracteres</string>
+    <string name="validation_fields_required">Todos los campos son obligatorios</string>
+    <string name="user_save_success">Usuario guardado correctamente</string>
+    <string name="user_save_error">Error al guardar usuario</string>
+
+
+
+</resources>
